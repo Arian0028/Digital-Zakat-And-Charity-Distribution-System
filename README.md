@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-# Digital-Zakat-And-Charity-Distribution-System
-A Digital Zakat and Charity Distribution System developed to manage and distribute Zakat and charitable donations.
-=======
+
 # Digital Zakat and Charity Distribution System
 
 PHP + MySQL donor module for XAMPP. Uses a simple MVC separation:
@@ -86,4 +83,3 @@ Digital Zakat And Charity Distribution System/
 │   └── donations_api.php
 │
 └── README.md
->>>>>>> f70300b (Initial commit - Digital Zakat And Charity Distribution System)
